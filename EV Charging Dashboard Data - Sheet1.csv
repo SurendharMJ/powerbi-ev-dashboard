@@ -1,0 +1,16 @@
+Station ID,Region,City,Utilisation %,Health Index,Revenue (£),Month,Full date,Year,Status
+STN-001,North,Manchester,85,92,12500,Jan,1/1/2025,2025,Active
+STN-002,South,London,45,68,6200,Jan,1/1/2025,2025,Active
+STN-003,East,Norwich,92,95,18900,Jan,1/1/2025,2025,Active
+STN-004,West,Bristol,38,55,4100,Jan,1/1/2025,2025,Maintenance
+STN-005,North,Leeds,78,88,11200,Feb,2/1/2025,2025,Active
+STN-006,South,Brighton,52,72,7100,Feb,2/1/2025,2025,Active
+STN-007,East,Cambridge,88,91,15600,Feb,2/1/2025,2025,Active
+STN-008,West,Exeter,42,60,4800,Feb,2/1/2025,2025,Active
+STN-009,North,Liverpool,81,89,13400,Mar,3/1/2025,2025,Active
+STN-010,South,Southampton,55,74,8200,Mar,3/1/2025,2025,Active
+STN-011,East,Ipswich,90,94,17200,Mar,3/1/2025,2025,Active
+STN-012,West,Plymouth,40,58,4500,Mar,3/1/2025,2025,Maintenance
+STN-013,North,Newcastle,83,90,14100,Apr,4/1/2025,2025,Active
+STN-014,South,Oxford,58,76,8900,Apr,4/1/2025,2025,Active
+STN-015,East,Peterborough,87,92,16300,Apr,4/1/2025,2025,Active
